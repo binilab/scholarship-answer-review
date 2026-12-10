@@ -28,7 +28,7 @@ uv pip install -r requirements.txt
 
 ## 최종 평가 25문항
 
-개발용 25문항과 최종용 25문항을 [답변 기능 구현 전에 고정했습니다](https://github.com/binilab/scholarship-answer-review/commit/26c4e83). 기존 키워드 검색 후보로 초안을 만드는 방식과, 학기·문의 유형을 먼저 확인하는 기본 답변을 같은 기준으로 비교했습니다.
+개발용 25문항과 최종용 25문항을 [평가 문항을 먼저 커밋한 뒤 답변 기능을 만들었습니다](https://github.com/binilab/scholarship-answer-review/commit/26c4e83). 기존 키워드 검색 후보로 초안을 만드는 방식과, 학기·문의 유형을 먼저 확인하는 기본 답변을 같은 기준으로 비교했습니다.
 
 | 지표 | 키워드 검색 기반 | 학기·문의 조건 적용 |
 | --- | ---: | ---: |
